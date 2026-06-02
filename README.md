@@ -1,0 +1,1 @@
+Programa em python que simula uma breve votação entre dois candidatos, com uma regra de transferência de votos. Não pra cunho de politica de esquerda ou de direita e sim  mostrar o que muitos sabem que uma urna eletrônica pode ser sim manipulada. 
